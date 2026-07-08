@@ -1,0 +1,15 @@
+packages:
+  - .
+
+onlyBuiltDependencies:
+  - '@prisma/engines'
+  - esbuild
+  - prisma
+allowBuilds:
+  '@firebase/util': true
+  '@prisma/engines': true
+  esbuild: true
+  prisma: true
+  protobufjs: true
+nodeLinker: hoisted
+virtualStoreDirMaxLength: 40

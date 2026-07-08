@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.vercel/
+*.log
+.env
+.env.local
+secrets/
+*firebase-adminsdk*.json
